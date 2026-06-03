@@ -1,0 +1,25 @@
+@startuml Teacher Use Cases
+left to right direction
+title Teacher Use Cases in School Management System
+
+actor :Teacher: as teacher
+
+usecase "Assign Grades" as assignGrades
+usecase "Remove Grades" as removeGrades
+usecase "Manage Course Content" as manageCourse
+usecase "View Course Enrollments" as viewEnrollments
+usecase "View All Students" as viewStudents
+usecase "View All Teachers" as viewTeachers
+
+teacher --> assignGrades
+teacher --> removeGrades
+teacher --> manageCourse
+teacher --> viewEnrollments
+teacher --> viewStudents
+teacher --> viewTeachers
+
+note "Can assign/remove grades\nfor their courses" as N2
+N2 .. assignGrades
+N2 .. removeGrades
+
+@enduml

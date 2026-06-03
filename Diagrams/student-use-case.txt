@@ -1,0 +1,23 @@
+@startuml Student Use Cases
+title Student Use Cases in School Management System
+
+left to right direction
+
+actor :Student: as student
+
+usecase "View Personal Info" as viewInfo
+usecase "View Enrolled Courses" as viewCourses
+usecase "View Grades" as viewGrades
+usecase "View All Students" as viewStudents
+usecase "View All Teachers" as viewTeachers
+
+student --> viewInfo
+student --> viewCourses
+student --> viewGrades
+student --> viewStudents
+student --> viewTeachers
+
+note "Can only view own grades" as N1
+N1 .. viewGrades
+
+@enduml
