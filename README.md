@@ -1,10 +1,10 @@
-# 🏫 School Management System — Java OOP
+# School Management System — Java OOP
 
 A console-based **School Management System** built in Java, demonstrating core Object-Oriented Programming principles including encapsulation, inheritance, polymorphism, and abstraction.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [About](#about)
 - [Features](#features)
